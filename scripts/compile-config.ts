@@ -37,7 +37,7 @@ export function buildGeneratedArtifacts(): {
   const packFiles = readdirSync(PACKS_DIR)
     .filter((name) => name.endsWith(".json"))
     .sort((a, b) => {
-      const order = ["house.json", "extended-neon.json", "extended-sol.json"];
+      const order = ["house.json", "reddit-nl.json", "extended-neon.json", "extended-sol.json"];
       const idxA = order.indexOf(a);
       const idxB = order.indexOf(b);
       if (idxA !== -1 && idxB !== -1) return idxA - idxB;

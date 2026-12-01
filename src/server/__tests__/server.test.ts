@@ -119,7 +119,7 @@ describe("Live HTTP + WebSocket Server", () => {
     expect(healthRes.status).toBe(200);
     const healthJson = (await healthRes.json()) as { ok: boolean; packs: number };
     expect(healthJson.ok).toBe(true);
-    expect(healthJson.packs).toBe(3);
+    expect(healthJson.packs).toBe(PROMPT_PACKS.length);
 
     const wsUrl = `ws://127.0.0.1:${server.port}/ws`;
     const host = await TestSocket.connect(wsUrl);

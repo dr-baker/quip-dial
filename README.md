@@ -35,7 +35,9 @@ In the first two rounds, everyone answers two prompts. The TV shows two answers 
 
 Pick the last round in the lobby. In **Ranked Finale**, everyone answers the same prompt and ranks their favorites with medals. In **Three-Line Duel**, players write three-part answers and vote head-to-head.
 
-The lobby includes the **House Pack**, **Extended: Neon**, and **Extended: Sol**, with 214 prompts total. You can enable packs individually or use the PG-13 filter.
+The lobby includes the **House Pack**, **Reddit Community Pack**, **Extended: Neon**, and **Extended: Sol**, with 260 prompts total. You can enable packs individually or use the PG-13 filter.
+
+The Reddit Community Pack adapts u/Acallaris's prompt previews and adds finale prompts and backup answers. [Original r/northernlion post](https://www.reddit.com/r/northernlion/comments/duhk4u/)
 
 ## Development checks
 
