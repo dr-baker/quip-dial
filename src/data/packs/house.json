@@ -1,0 +1,453 @@
+{
+  "id": "house",
+  "name": "House Pack",
+  "subtitle": "Odd jobs, small disasters, and the people who make them worse",
+  "author": "Quip Dial",
+  "standard": [
+    {
+      "id": "house-01",
+      "text": "The laundromat has a red button labeled DO NOT PRESS DURING A SPIN CYCLE. What does it do?",
+      "backupAnswers": [
+        "Pages a referee",
+        "Switches the dryers to applause"
+      ]
+    },
+    {
+      "id": "house-02",
+      "text": "The first sentence on the back of a map drawn by a rooster.",
+      "backupAnswers": [
+        "If you can read this, it's already morning.",
+        "North is wherever the good gravel is."
+      ]
+    },
+    {
+      "id": "house-03",
+      "text": "A school crossing guard's walk-up song.",
+      "backupAnswers": [
+        "Fluorescent and Furious",
+        "I Got the Right of Way"
+      ]
+    },
+    {
+      "id": "house-04",
+      "text": "A reason the library has a drawer labeled IN CASE OF TUESDAY.",
+      "backupAnswers": [
+        "That's when the books start calling in sick.",
+        "It contains a spare Wednesday."
+      ]
+    },
+    {
+      "id": "house-05",
+      "text": "What's the least reassuring thing a bird can say after landing on your shoulder?",
+      "backupAnswers": [
+        "Finally. A witness.",
+        "I was told you'd have cash."
+      ]
+    },
+    {
+      "id": "house-06",
+      "text": "The fine print on a free sunset.",
+      "backupAnswers": [
+        "Some assembly required after dusk.",
+        "The birds are billed separately."
+      ]
+    },
+    {
+      "id": "house-07",
+      "text": "A museum plaque for the chair everyone puts their laundry on.",
+      "backupAnswers": [
+        "Portrait of a Person Who Meant to Fold It",
+        "The only surviving piece of the floor"
+      ]
+    },
+    {
+      "id": "house-08",
+      "text": "A deli lets you order your sandwich by emotion. What are you having?",
+      "backupAnswers": [
+        "A medium grudge on rye",
+        "Grief with a side of pickles"
+      ]
+    },
+    {
+      "id": "house-09",
+      "text": "The weather forecast for the inside of your bag.",
+      "backupAnswers": [
+        "A chance of crumbs before noon",
+        "Two mints approaching from the east"
+      ]
+    },
+    {
+      "id": "house-10",
+      "text": "What does the moon write on its out-of-office reply?",
+      "backupAnswers": [
+        "Please direct all night business to the porch light.",
+        "I'm out through Thursday. Check the tide first."
+      ]
+    },
+    {
+      "id": "house-11",
+      "text": "A sentence that makes an otherwise ordinary recipe sound like a dare.",
+      "backupAnswers": [
+        "Set one egg aside for your alibi.",
+        "Stir until the neighbor denies everything."
+      ]
+    },
+    {
+      "id": "house-12",
+      "text": "The headline in an ant newspaper the day a picnic blanket gets folded.",
+      "backupAnswers": [
+        "Local Park Now a Duplex",
+        "Crumb Futures Down 40 Percent"
+      ]
+    },
+    {
+      "id": "house-13",
+      "text": "Your barber offers a new haircut called The Meeting. What do you look like?",
+      "backupAnswers": [
+        "Same as before, just forty minutes older",
+        "Short on the sides and long on unsolicited feedback"
+      ]
+    },
+    {
+      "id": "house-14",
+      "text": "What would make you suspect the elevator has a favorite floor?",
+      "backupAnswers": [
+        "It calls the basement by its first name.",
+        "It only plays the good song on six."
+      ]
+    },
+    {
+      "id": "house-15",
+      "text": "What should the tiny bell on a snail's front door say?",
+      "backupAnswers": [
+        "RING FOR A 3 TO 5 BUSINESS DAY RESPONSE",
+        "Please don't circle back."
+      ]
+    },
+    {
+      "id": "house-16",
+      "text": "The official excuse for getting your kite stuck in the town clock.",
+      "backupAnswers": [
+        "It was an authorized stress test.",
+        "It wanted better hours."
+      ]
+    },
+    {
+      "id": "house-17",
+      "text": "The name of a candle your landlord would sell.",
+      "backupAnswers": [
+        "Beige Again",
+        "Freshly Painted Over"
+      ]
+    },
+    {
+      "id": "house-18",
+      "text": "A fee nobody expected at the wishing well.",
+      "backupAnswers": [
+        "Two cents for emotional processing",
+        "A quarter to be put on the list"
+      ]
+    },
+    {
+      "id": "house-19",
+      "text": "The phrase that unlocks a secret compartment in a bread box.",
+      "backupAnswers": [
+        "Open, sourdough.",
+        "I'm with the yeast inspector."
+      ]
+    },
+    {
+      "id": "house-20",
+      "text": "One perk that might make you join a neighborhood clock-watching club.",
+      "backupAnswers": [
+        "You get to leave exactly on time.",
+        "They supply the side-eye."
+      ]
+    },
+    {
+      "id": "house-21",
+      "text": "The line that gets a werewolf banned from voice lessons.",
+      "backupAnswers": [
+        "Does this count as a wind instrument?",
+        "I can only hit that note outdoors."
+      ]
+    },
+    {
+      "id": "house-22",
+      "text": "A voicemail a mountain would leave after you turned around halfway up.",
+      "backupAnswers": [
+        "You forgot your sweatshirt. Again.",
+        "If this is about the shortcut, we need to talk."
+      ]
+    },
+    {
+      "id": "house-23",
+      "text": "What advice would a parking meter give to someone going on a first date?",
+      "backupAnswers": [
+        "Show up with change and an exit plan.",
+        "Never pay for more than an hour up front."
+      ]
+    },
+    {
+      "id": "house-24",
+      "text": "A wildly inaccurate description on a bag of plain crackers.",
+      "backupAnswers": [
+        "Enthusiastically moist",
+        "Flavor that lasts until the bag opens"
+      ]
+    },
+    {
+      "id": "house-25",
+      "text": "What would a lost-and-found sign at the bottom of the ocean say?",
+      "backupAnswers": [
+        "Glasses, keys, and one entire pier",
+        "If you lost a shoe, it's an apartment now."
+      ]
+    },
+    {
+      "id": "house-26",
+      "text": "The first rule of a sleepover held in a model home.",
+      "backupAnswers": [
+        "All secrets must be told in the sample kitchen.",
+        "If you open a drawer, you have to buy it."
+      ]
+    },
+    {
+      "id": "house-27",
+      "text": "A message scrawled underneath the lid of a piano bench.",
+      "backupAnswers": [
+        "Do not feed the bass clef.",
+        "The metronome knows where you live."
+      ]
+    },
+    {
+      "id": "house-28",
+      "text": "The prize for correctly guessing how many chairs are in town hall.",
+      "backupAnswers": [
+        "One fewer chair in town hall",
+        "Naming rights to the folding ones"
+      ]
+    },
+    {
+      "id": "house-29",
+      "text": "A polite way to tell an owl it has called the wrong house.",
+      "backupAnswers": [
+        "That's the other hoot line.",
+        "Please direct all inquiries to the barn."
+      ]
+    },
+    {
+      "id": "house-30",
+      "text": "A surprising job requirement for the person who paints the lines on a road.",
+      "backupAnswers": [
+        "Must be able to walk backward at 50 mph",
+        "Cannot be in a committed relationship with a curve"
+      ]
+    },
+    {
+      "id": "house-31",
+      "text": "The apology printed on a souvenir snow globe after a rough winter.",
+      "backupAnswers": [
+        "We got carried away.",
+        "Try shaking it the other direction."
+      ]
+    },
+    {
+      "id": "house-32",
+      "text": "What tipped you off that your suitcase had gone on holiday without you?",
+      "backupAnswers": [
+        "It came home with a better tan.",
+        "It started calling my backpack darling."
+      ]
+    }
+  ],
+  "rankedFinale": [
+    {
+      "id": "house-rf-01",
+      "kind": "acronym",
+      "acronym": "PSA",
+      "text": "A squirrel is about to make a public announcement. What does P.S.A. stand for?",
+      "backupAnswers": [
+        "Protect Street Acorns",
+        "Please Stop Asking"
+      ]
+    },
+    {
+      "id": "house-rf-02",
+      "kind": "prompt",
+      "text": "A hat blows across town in a windstorm. Write the line on the missing poster for its owner.",
+      "backupAnswers": [
+        "Last seen below me",
+        "Bald, probably furious, answers to Kevin"
+      ]
+    },
+    {
+      "id": "house-rf-03",
+      "kind": "acronym",
+      "acronym": "RFP",
+      "text": "The community garden sent out an R.F.P. What does it stand for?",
+      "backupAnswers": [
+        "Radishes For Peace",
+        "Return Found Pumpkins"
+      ]
+    },
+    {
+      "id": "house-rf-04",
+      "kind": "prompt",
+      "text": "You're a night-shift security guard at a wax museum. Write the strangest line in your shift report.",
+      "backupAnswers": [
+        "The mayor winked at 3:11. Please advise.",
+        "Everyone in gallery two gained a mustache."
+      ]
+    },
+    {
+      "id": "house-rf-05",
+      "kind": "acronym",
+      "acronym": "ETA",
+      "text": "A time traveler asks for your E.T.A. What does it stand for?",
+      "backupAnswers": [
+        "Estimated Tuesday Arrival",
+        "Explain That Ankle"
+      ]
+    },
+    {
+      "id": "house-rf-06",
+      "kind": "prompt",
+      "text": "Write the receipt note a lighthouse leaves for the fog that rented it.",
+      "backupAnswers": [
+        "You left the whole thing damp.",
+        "Please pick up the boats you brought."
+      ]
+    }
+  ],
+  "threeLine": [
+    {
+      "id": "house-tl-01",
+      "text": "A town is trying to be the first to put a vending machine on the moon. Name three buttons on it.",
+      "backupAnswers": [
+        [
+          "Warm air",
+          "Cold air",
+          "Exact change back"
+        ],
+        [
+          "Half a flag",
+          "One emergency sandwich",
+          "Return to Earth"
+        ]
+      ]
+    },
+    {
+      "id": "house-tl-02",
+      "text": "Name three things you'd bring to the first staff meeting at a haunted office.",
+      "backupAnswers": [
+        [
+          "A regular stapler",
+          "An exorcism stapler",
+          "A name tag for the cold spot"
+        ],
+        [
+          "Minutes from 1892",
+          "Six headstones in lieu of chairs",
+          "A resignation letter"
+        ]
+      ]
+    },
+    {
+      "id": "house-tl-03",
+      "text": "A room spray claims to smell like an entire road trip. Name the three scent notes.",
+      "backupAnswers": [
+        [
+          "Warm seat belt",
+          "Tollbooth coins",
+          "Cold drive-through fries"
+        ],
+        [
+          "Unopened map",
+          "Carpet at a motel",
+          "Dad's last nerve"
+        ]
+      ]
+    },
+    {
+      "id": "house-tl-04",
+      "text": "Write three very specific coupon deals for the town's annual rummage sale.",
+      "backupAnswers": [
+        [
+          "One cent off a bent fork",
+          "Two lids for the price of none",
+          "Free apology with any horn"
+        ],
+        [
+          "Buy a mixer, get a cord eventually",
+          "Five off the matching sock",
+          "Half price on a whole regret"
+        ]
+      ]
+    },
+    {
+      "id": "house-tl-05",
+      "text": "Your local bowling alley gets a listing in a travel guide. Write three amenities it brags about.",
+      "backupAnswers": [
+        [
+          "Shoes from several eras",
+          "Pins reset on most Tuesdays",
+          "The good lane is wide"
+        ],
+        [
+          "Parking for one bus or nine bikes",
+          "The rental desk has hot water",
+          "Minimal questions about the smell"
+        ]
+      ]
+    },
+    {
+      "id": "house-tl-06",
+      "text": "The mayor is a goose. Name three campaign promises on its yard sign.",
+      "backupAnswers": [
+        [
+          "More bread",
+          "Less eye contact",
+          "Open season on joggers"
+        ],
+        [
+          "A pond in every yard",
+          "Honks you can hear from work",
+          "Fewer belts in government"
+        ]
+      ]
+    },
+    {
+      "id": "house-tl-07",
+      "text": "You bought a radio that can pick up any three stations in your house. What are their names?",
+      "backupAnswers": [
+        [
+          "Fridge After Dark",
+          "The Loose Hinge Hour",
+          "Dog Bark Traffic"
+        ],
+        [
+          "Upstairs Footstep FM",
+          "Sink Drip Sports",
+          "The Heat Pump Countdown"
+        ]
+      ]
+    },
+    {
+      "id": "house-tl-08",
+      "text": "The county fair gives your junk drawer three blue ribbons. What are the award categories?",
+      "backupAnswers": [
+        [
+          "Best Charger for a Lost Phone",
+          "Highest Density of Twist Ties",
+          "Mystery Key of the Year"
+        ],
+        [
+          "Best Solo Chopstick",
+          "Loose Screw With Most Potential",
+          "Longest Stored Appliance Manual"
+        ]
+      ]
+    }
+  ]
+}

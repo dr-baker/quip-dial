@@ -1,0 +1,41 @@
+{
+  "name": "quip-dial",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "compile:config": "tsx scripts/compile-config.ts",
+    "lint:invariants": "tsx scripts/lint-invariants.ts",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "build:client": "vite build",
+    "build:server": "tsc -p tsconfig.server.json",
+    "build": "npm run compile:config && npm run build:client && npm run build:server",
+    "dev:server": "tsx watch src/server/index.ts --port 3456",
+    "dev:client": "vite",
+    "start": "node dist/server/server/index.js --open",
+    "play": "npm run build && npm run start",
+    "check": "npm run compile:config && npm run lint:invariants && npm run typecheck && npm run test"
+  },
+  "dependencies": {
+    "qrcode": "^1.5.4",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "ws": "^8.18.1",
+    "zod": "^3.24.2"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.1.4",
+    "@types/node": "^22.14.0",
+    "@types/qrcode": "^1.5.5",
+    "@types/react": "^19.1.0",
+    "@types/react-dom": "^19.1.0",
+    "@types/ws": "^8.18.0",
+    "@vitejs/plugin-react": "^4.4.1",
+    "tailwindcss": "^4.1.4",
+    "tsx": "^4.19.3",
+    "typescript": "^5.8.3",
+    "vite": "^6.3.2",
+    "vitest": "^3.1.2"
+  }
+}

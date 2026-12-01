@@ -1,0 +1,109 @@
+{
+  "server": {
+    "defaultPort": 3456,
+    "roomCodeLength": 4,
+    "roomCodeAlphabet": "ABCDEFGHJKMNPQRSTUVWXYZ",
+    "blockedRoomCodes": ["FUCK", "SHIT", "CUNT", "DICK", "COCK", "PISS", "ANAL", "RAPE", "NAZI", "SLUT", "TWAT", "FAGS", "NIGG"],
+    "maxRooms": 24,
+    "idleRoomTtlMs": 7200000,
+    "wsHeartbeatMs": 15000,
+    "wsLivenessIntervalMs": 25000,
+    "maxWsPayloadBytes": 16384,
+    "reclaimRequestTtlMs": 60000
+  },
+  "show": {
+    "audienceVoteGraceMs": 4500,
+    "disconnectedWriteGraceMs": 10000,
+    "buzzerSaveThresholdMs": 1500,
+    "speedDemonThresholdMs": 6500,
+    "maxHostRemarksPerGame": 5
+  },
+  "players": {
+    "minPlayers": 3,
+    "maxPlayers": 8,
+    "maxAudience": 40,
+    "maxNameLength": 16,
+    "maxAnswerLength": 90,
+    "maxThreeLinePartLength": 42
+  },
+  "scoring": {
+    "round1Pool": 1000,
+    "round2Pool": 2000,
+    "threeLinePool": 3000,
+    "round1SweepBonus": 500,
+    "round2SweepBonus": 1000,
+    "threeLineSweepBonus": 1500,
+    "minVotersForSweep": 2,
+    "backupAnswerMultiplier": 0.5,
+    "audienceVoteWeight": 1,
+    "rankedFinaleMedalPoints": {
+      "gold": 600,
+      "silver": 400,
+      "bronze": 200
+    },
+    "rankedFinaleWinnerBonus": 500
+  },
+  "timers": {
+    "standard": {
+      "roundIntroMs": 3600,
+      "writingStandardMs": 65000,
+      "writingFinalMs": 75000,
+      "matchupRevealMs": 3200,
+      "votingStandardMs": 22000,
+      "votingFinalMs": 35000,
+      "matchupResultMs": 5400,
+      "specialResultMs": 6800,
+      "jinxResultMs": 5000,
+      "scoreboardMs": 5500,
+      "rankedFinaleResultMs": 8000,
+      "resultRevealDelayMs": 850
+    },
+    "relaxed": {
+      "roundIntroMs": 4200,
+      "writingStandardMs": 95000,
+      "writingFinalMs": 105000,
+      "matchupRevealMs": 3800,
+      "votingStandardMs": 32000,
+      "votingFinalMs": 48000,
+      "matchupResultMs": 6800,
+      "specialResultMs": 8200,
+      "jinxResultMs": 5600,
+      "scoreboardMs": 6800,
+      "rankedFinaleResultMs": 9200,
+      "resultRevealDelayMs": 850
+    },
+    "quick": {
+      "roundIntroMs": 2400,
+      "writingStandardMs": 42000,
+      "writingFinalMs": 50000,
+      "matchupRevealMs": 2200,
+      "votingStandardMs": 15000,
+      "votingFinalMs": 24000,
+      "matchupResultMs": 4200,
+      "specialResultMs": 5200,
+      "jinxResultMs": 3500,
+      "scoreboardMs": 4400,
+      "rankedFinaleResultMs": 6000,
+      "resultRevealDelayMs": 350
+    }
+  },
+  "avatars": [
+    { "id": "pip", "label": "Pip", "tagline": "Cool Cat", "color": "#E8483C" },
+    { "id": "barnaby", "label": "Barnaby", "tagline": "Bucket Frog", "color": "#1F9D7A" },
+    { "id": "marmalade", "label": "Marmalade", "tagline": "Party Duck", "color": "#F4B41A" },
+    { "id": "wisp", "label": "Wisp", "tagline": "Nerd Ghost", "color": "#2B59C3" },
+    { "id": "prickles", "label": "Prickles", "tagline": "Potted Cactus", "color": "#2E7D5B" },
+    { "id": "crisp", "label": "Crisp", "tagline": "Wired Toast", "color": "#D97724" },
+    { "id": "zorp", "label": "Zorp", "tagline": "Smug Alien", "color": "#7C4DFF" },
+    { "id": "noodle", "label": "Noodle", "tagline": "Axolotl", "color": "#E05286" },
+    { "id": "clank", "label": "Clank", "tagline": "Retro Bot", "color": "#1B8AA8" },
+    { "id": "boba", "label": "Boba", "tagline": "Scarf Pigeon", "color": "#8E3B63" }
+  ],
+  "bots": {
+    "names": ["Botley", "QuipBot", "EggBot", "Snark9000", "WittyAI", "Punster"],
+    "writeDelayMinMs": 2400,
+    "writeDelayMaxMs": 6500,
+    "voteDelayMinMs": 1200,
+    "voteDelayMaxMs": 3500
+  }
+}
